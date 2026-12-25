@@ -38,7 +38,7 @@ difficult decisions through PoCs, and staying in code through production.
 | [**kc-pg-provider**](https://github.com/shvyrev/kc-pg-provider) | Keycloak User Storage SPI provider backed by PostgreSQL — lookup, registration, credentials and queries served from your own `users` schema |
 | [**kc-events**](https://github.com/shvyrev/kc-events) | Keycloak events into Kafka **without a custom SPI** — a connector tails the database; events survive restarts, in order |
 | [**keycloak-spi**](https://github.com/shvyrev/keycloak-spi) | Minimal Keycloak Realm REST Resource SPI: custom REST endpoints on the Keycloak server |
-| [**contest_fun**](https://github.com/shvyrev/contest_fun) | Contest solution in Quarkus: human-moderated content publishing workflow — sealed types, provider annotations |
+| [**esia-oidc-skill**](https://github.com/shvyrev/esia-oidc-skill) | Open-source Agent Skill for secure ESIA (Gosuslugi) sign-in integration, OAuth/OIDC validation, GOST cryptography boundaries and test planning |
 
 ### Latest blog posts
 
